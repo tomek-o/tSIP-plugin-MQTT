@@ -1,0 +1,12 @@
+{
+   "brokerHost" : "mqtt.example.local",
+   "brokerPort" : 1883,
+   "username" : "tsip",
+   "password" : "secret",
+   "clientId" : "",
+   "topicPrefix" : "tsip",
+   "qos" : 0,
+   "retain" : false,
+   "keepAlive" : 60,
+   "events" : [ "call_state", "registration" ]
+}
